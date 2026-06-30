@@ -1,4 +1,4 @@
-# Pet-s-Manina
+# Pet-s-Mania
 Git version: 2.49.0
 Github version: GitHub
 Nome do Repositório: petsmania
